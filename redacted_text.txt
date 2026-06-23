@@ -1,0 +1,10 @@
+Проверка файла завершена
+Исходный файл: sample_data/test_personal_data.txt
+Очищенный файл: output/redacted_text.txt
+JSON-отчет: output/scan_report.json
+
+Найденные типы данных:
+- email: 2
+- phone: 2
+- passport_like: 1
+- snils_like: 1

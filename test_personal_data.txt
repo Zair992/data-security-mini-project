@@ -1,0 +1,28 @@
+{
+  "email": {
+    "count": 2,
+    "examples": [
+      "ivan.petrov@example.com",
+      "anna.sokolova@company.ru"
+    ]
+  },
+  "phone": {
+    "count": 2,
+    "examples": [
+      "+7 (916) 123-45-67",
+      "8 999 222 33 44"
+    ]
+  },
+  "passport_like": {
+    "count": 1,
+    "examples": [
+      "4510 123456"
+    ]
+  },
+  "snils_like": {
+    "count": 1,
+    "examples": [
+      "123-456-789 00"
+    ]
+  }
+}
